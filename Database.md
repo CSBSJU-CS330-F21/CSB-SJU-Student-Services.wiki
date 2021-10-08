@@ -13,7 +13,9 @@
 * mySQL
 ## SQL Database Types
 ### SQLite
+Stored in a file, would be very easy to setup but would quickly become out of sync with every other copy of the file/database (meaning edits to the database on one computer wouldn't show up on anyone else's unless they manually copied the file to the other computers).
 ### MySQL
+works as a server/client, would be used in a production/real life environment to hold data for a website. 
 ## Useful Links
 [Github Awesome DB Tools](https://github.com/mgramin/awesome-db-tools#readme)
 
