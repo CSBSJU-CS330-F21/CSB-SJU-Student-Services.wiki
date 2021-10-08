@@ -31,3 +31,5 @@
 [DataGrip](https://www.jetbrains.com/datagrip/)
 
 [Tutorial](https://www.tutorialspoint.com/mysql/index.htm)
+
+[JDBC - the connector for SQL and Java](https://docs.oracle.com/javase/tutorial/jdbc/basics/index.html)
